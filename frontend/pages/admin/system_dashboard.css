@@ -1,0 +1,51 @@
+/* System Admin Dashboard Styles */
+.dashboard-container {
+    padding: 20px;
+}
+
+.health-card {
+    background: linear-gradient(45deg, #0f172a, #1e293b);
+    padding: 20px;
+    border-radius: 16px;
+    border: 1px solid var(--glass-border);
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.health-status {
+    font-size: 2rem;
+    color: var(--success-color);
+    margin: 10px 0;
+}
+
+.section-title {
+    margin: 20px 0 10px;
+    color: var(--primary-color);
+}
+
+.list-item {
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.action-btn {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.8rem;
+    margin-left: 5px;
+}
+
+.btn-approve {
+    background: var(--success-color);
+    color: black;
+}
+
+.btn-decline {
+    background: var(--danger-color);
+    color: white;
+}

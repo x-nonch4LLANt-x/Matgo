@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sacco Admin - Matgo</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="sacco_dashboard.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <header class="glass"
+            style="position: relative; top: 0; left: 0; width: 100%; margin-bottom: 20px; border-radius: 0 0 20px 20px; display: flex; justify-content: space-between; padding: 15px; align-items: center;">
+            <h3>Sacco Admin</h3>
+            <div class="flex-center gap-2">
+                <span id="adminName">Admin</span>
+            </div>
+        </header>
+
+        <div class="stats-grid">
+            <div class="glass glass-card stat-card">
+                <div class="stat-value">12</div>
+                <p>Fleets</p>
+            </div>
+            <div class="glass glass-card stat-card">
+                <div class="stat-value">5</div>
+                <p>Routes</p>
+            </div>
+        </div>
+
+        <h4 class="section-title">Fleet Management</h4>
+        <div id="fleetList">
+            <!-- JS Generated -->
+        </div>
+
+        <div class="glass glass-card mt-4">
+            <h4>System Access</h4>
+            <p class="mt-1">Upgrade to System Admin to manage platform-wide settings.</p>
+            <button class="btn btn-primary w-full mt-2" onclick="applySystemAdmin()">Apply for System Admin</button>
+        </div>
+    </div>
+
+    <!-- Sidebar Navigation -->
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <div class="sidebar glass">
+        <div class="sidebar-top">
+            <h3>Matgo</h3>
+            <p style="font-size: 0.8rem; opacity: 0.7;">Hello, <span id="sidebarUser">Admin</span></p>
+        </div>
+        <div class="sidebar-links">
+            <a href="sacco_dashboard.html" class="sidebar-link active"><span class="sidebar-icon">📊</span>
+                Dashboard</a>
+            <a href="#" class="sidebar-link"><span class="sidebar-icon">🚌</span> Fleets</a>
+            <a href="#" class="sidebar-link"><span class="sidebar-icon">📍</span> Routes</a>
+            <a href="#" class="sidebar-link"><span class="sidebar-icon">👤</span> Profile</a>
+        </div>
+        <div class="sidebar-bottom">
+            <a href="#" onclick="logout()" class="sidebar-link" style="color: var(--danger-color);"><span
+                    class="sidebar-icon">🚪</span> Logout</a>
+        </div>
+    </div>
+
+    <script src="../../js/main.js"></script>
+    <script src="sacco_dashboard.js"></script>
+</body>
+
+</html>

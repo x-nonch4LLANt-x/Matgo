@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOS - Matgo</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="sos.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="sos-container">
+        <header class="glass glass-nav"
+            style="position: fixed; top: 0; transform: translateX(-50%); left: 50%; width: 90%; margin-top: 20px; justify-content: space-between; z-index: 100;">
+            <h3>Emergency</h3>
+            <a href="javascript:history.back()" style="text-decoration: none; font-size: 1.5rem;">✕</a>
+        </header>
+
+        <div class="sos-btn-large" onclick="sendDistressSignal()">
+            SOS
+        </div>
+        <p class="text-center">Press to send distress signal with live location</p>
+
+        <div class="contact-list">
+            <div class="glass glass-card contact-item" onclick="callContact('Police', '999')">
+                <div class="flex-center">
+                    <span class="contact-icon">👮</span>
+                    <span>Kenya Police</span>
+                </div>
+                <span>📞</span>
+            </div>
+            <div class="glass glass-card contact-item" onclick="callContact('Ambulance', '911')">
+                <div class="flex-center">
+                    <span class="contact-icon">🚑</span>
+                    <span>Ambulance</span>
+                </div>
+                <span>📞</span>
+            </div>
+            <div class="glass glass-card contact-item" onclick="callContact('Matgo HQ', '0700000000')">
+                <div class="flex-center">
+                    <span class="contact-icon">🏢</span>
+                    <span>Matgo HQ</span>
+                </div>
+                <span>📞</span>
+            </div>
+            <div class="glass glass-card contact-item" onclick="callContact('Sacco Manager', '0711111111')">
+                <div class="flex-center">
+                    <span class="contact-icon">🚌</span>
+                    <span>Sacco Manager</span>
+                </div>
+                <span>📞</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../js/main.js"></script>
+    <script src="sos.js"></script>
+</body>
+
+</html>

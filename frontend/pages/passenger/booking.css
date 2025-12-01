@@ -1,0 +1,176 @@
+/* Booking Page Styles */
+.booking-container {
+    padding: 20px;
+    padding-bottom: 80px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Collision Fix */
+.header-section {
+    padding-left: 60px !important;
+    /* Clear menu toggle */
+}
+
+/* Step Indicator */
+.step-indicator {
+    display: flex;
+    justify-content: center;
+    /* Center steps */
+    gap: 15px;
+    /* Reduce gap */
+    margin-bottom: 30px;
+}
+
+.step {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    color: var(--text-dark);
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.step.active {
+    background: var(--primary-color);
+    box-shadow: 0 0 15px rgba(155, 93, 229, 0.5);
+    transform: scale(1.1);
+}
+
+.step.completed {
+    background: var(--success-color);
+    color: black;
+    animation: popCheck 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.step.completed::after {
+    content: '✓';
+    font-size: 1.2rem;
+}
+
+.step.completed span {
+    display: none;
+    /* Hide number */
+}
+
+@keyframes popCheck {
+    0% {
+        transform: scale(0.8);
+        opacity: 0;
+    }
+
+    50% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Content Layout Fix */
+.booking-step {
+    display: none;
+    flex: 1;
+    display: flex;
+    /* Flex to center content if needed */
+    flex-direction: column;
+    justify-content: center;
+    /* Center vertically */
+}
+
+.booking-step.active {
+    display: flex;
+    animation: fadeIn 0.5s ease;
+}
+
+/* Ensure card takes space but not too much */
+.booking-step.glass-card {
+    margin-top: auto;
+    margin-bottom: auto;
+    max-width: 500px;
+    width: 100%;
+    align-self: center;
+}
+
+/* Seat Grid */
+.bus-layout {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.seat {
+    width: 40px;
+    height: 40px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    font-size: 0.8rem;
+    transition: all 0.2s;
+}
+
+.seat:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.seat.selected {
+    background: var(--success-color);
+    color: black;
+    transform: scale(1.05);
+}
+
+.seat.occupied {
+    background: var(--danger-color);
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.aisle {
+    grid-column: 3;
+    pointer-events: none;
+}
+
+/* Receipt */
+.receipt-card {
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.receipt-header {
+    border-bottom: 2px dashed #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+}
+
+.receipt-details {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.qr-code {
+    width: 100px;
+    height: 100px;
+    background: #eee;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

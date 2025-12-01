@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Matgo</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="home.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!-- Moving Background -->
+    <div class="animated-background">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="passenger-container page-enter">
+        <header class="header-section glass">
+            <div style="width: 45px;"></div> <!-- Spacer for fixed menu toggle -->
+            <div class="user-greeting text-center">
+                <p style="font-size: 0.9rem; opacity: 0.8; margin-bottom: -5px;">Hello 👋,</p>
+                <h3 id="username" style="margin: 0; color: var(--primary-color);">Passenger</h3>
+            </div>
+            <div class="profile-icon flex-center gap-2" style="gap: 10px;">
+                <a href="../notifications.html" class="header-icon-btn">
+                    <span style="position: relative;">
+                        🔔
+                        <span class="notification-badge">2</span>
+                    </span>
+                </a>
+                <a href="profile.html" class="btn btn-secondary"
+                    style="border-radius: 50%; width: 45px; height: 45px; display: flex; justify-content: center; align-items: center; padding: 0;">👤</a>
+            </div>
+        </header>
+
+        <div class="glass glass-card map-container animate-fade-in">
+            <div id="map" style="width: 100%; height: 100%; border-radius: 12px;"></div>
+            <!-- Google Maps will inject here -->
+        </div>
+
+        <div id="nextStopCard" class="glass glass-card next-stop-card hidden animate-slide-up">
+            <div class="stop-info">
+                <h4 data-i18n="next_stop">Next Stop</h4>
+                <h2 id="nextStopName" style="color: var(--primary-color);">Karen</h2>
+                <p id="nextStopDistance" style="opacity: 0.8;">500m away</p>
+            </div>
+            <div class="stop-action">
+                <p id="stopActionText" style="font-weight: 600; color: var(--success-color);" data-i18n="relax">Sit and
+                    relax.</p>
+            </div>
+        </div>
+
+        <div class="action-grid">
+            <a href="booking.html" class="glass glass-card action-card">
+                <span class="action-icon">🚌</span>
+                <span>Book Trip</span>
+            </a>
+            <a href="scan_pay.html" class="glass glass-card action-card">
+                <span class="action-icon">📱</span>
+                <span>Scan & Pay</span>
+            </a>
+            <a href="../sos/sos.html" class="glass glass-card action-card" style="border-color: var(--danger-color);">
+                <span class="action-icon">🆘</span>
+                <span style="color: var(--danger-color);">SOS</span>
+            </a>
+        </div>
+
+        <!-- Sidebar Navigation -->
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <div class="sidebar glass">
+            <div class="sidebar-top">
+                <h3>Matgo</h3>
+                <p style="font-size: 0.8rem; opacity: 0.7;">Hello, <span id="sidebarUser">User</span></p>
+            </div>
+            <div class="sidebar-links">
+                <a href="home.html" class="sidebar-link active"><span class="sidebar-icon">🏠</span> Home</a>
+                <a href="../notifications.html" class="sidebar-link"><span class="sidebar-icon">🔔</span>
+                    Notifications</a>
+                <a href="booking.html" class="sidebar-link"><span class="sidebar-icon">🎫</span> Book Trip</a>
+                <a href="scan_pay.html" class="sidebar-link"><span class="sidebar-icon">💳</span> Scan & Pay</a>
+                <a href="profile.html" class="sidebar-link"><span class="sidebar-icon">👤</span> Profile</a>
+            </div>
+            <div class="sidebar-bottom">
+                <a href="#" onclick="logout()" class="sidebar-link" style="color: var(--danger-color);"><span
+                        class="sidebar-icon">🚪</span> Logout</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../js/main.js"></script>
+    <script src="../../js/i18n.js"></script>
+    <script src="../../js/route_data.js"></script>
+    <!-- Placeholder for Google Maps API - Replace YOUR_API_KEY with actual key -->
+    <script src="https://maps.googleapis.com/maps/api/js?key=YOUR_API_KEY&callback=initMap" async defer></script>
+    <script src="home.js"></script>
+</body>
+
+</html>

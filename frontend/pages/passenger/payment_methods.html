@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Methods - Matgo</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="profile_subpages.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="subpage-container">
+        <header class="header-section">
+            <a href="profile.html" class="btn btn-secondary back-btn">←</a>
+            <h2 style="margin-left: 20px;">Payment Methods</h2>
+        </header>
+
+        <div class="payment-methods-list animate-fade-in">
+            <div class="glass glass-card payment-method-card" data-method="mpesa">
+                <div class="method-icon" style="color: #4CAF50;">📱</div>
+                <div class="method-details">
+                    <h3>M-Pesa</h3>
+                    <p style="opacity: 0.7; font-size: 0.9rem;">Pay via STK Push</p>
+                </div>
+            </div>
+
+            <div class="glass glass-card payment-method-card" data-method="airtel">
+                <div class="method-icon" style="color: #F44336;">🔴</div>
+                <div class="method-details">
+                    <h3>Airtel Money</h3>
+                    <p style="opacity: 0.7; font-size: 0.9rem;">Mobile Money</p>
+                </div>
+            </div>
+
+            <div class="glass glass-card payment-method-card" data-method="cash">
+                <div class="method-icon" style="color: #FFC107;">💵</div>
+                <div class="method-details">
+                    <h3>Cash</h3>
+                    <p style="opacity: 0.7; font-size: 0.9rem;">Pay to Conductor</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../js/main.js"></script>
+    <script src="profile_subpages.js"></script>
+</body>
+
+</html>

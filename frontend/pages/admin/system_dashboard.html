@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>System Admin - Matgo</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="system_dashboard.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="dashboard-container">
+        <header class="glass"
+            style="position: relative; top: 0; left: 0; width: 100%; margin-bottom: 20px; border-radius: 0 0 20px 20px; display: flex; justify-content: space-between; padding: 15px; align-items: center;">
+            <h3>System Admin</h3>
+            <div class="flex-center gap-2">
+                <span id="adminName">Admin</span>
+            </div>
+        </header>
+
+        <div class="health-card">
+            <h4>System Health</h4>
+            <div class="health-status">98%</div>
+            <p>All Systems Operational</p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="glass glass-card stat-card">
+                <div class="stat-value">150</div>
+                <p>Total Fleets</p>
+            </div>
+            <div class="glass glass-card stat-card">
+                <div class="stat-value">5k+</div>
+                <p>Users</p>
+            </div>
+        </div>
+
+        <h4 class="section-title">Pending Applications</h4>
+        <div id="appList">
+            <!-- JS Generated -->
+        </div>
+
+        <div class="glass glass-card mt-4">
+            <h4>User Management</h4>
+            <button class="btn btn-secondary w-full mt-2">View All Users</button>
+        </div>
+    </div>
+
+    <!-- Sidebar Navigation -->
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+    <div class="sidebar glass">
+        <div class="sidebar-top">
+            <h3>Matgo</h3>
+            <p style="font-size: 0.8rem; opacity: 0.7;">Hello, <span id="sidebarUser">Admin</span></p>
+        </div>
+        <div class="sidebar-links">
+            <a href="system_dashboard.html" class="sidebar-link active"><span class="sidebar-icon">📊</span>
+                Dashboard</a>
+            <a href="#" class="sidebar-link"><span class="sidebar-icon">🚌</span> All Fleets</a>
+            <a href="#" class="sidebar-link"><span class="sidebar-icon">👥</span> Users</a>
+            <a href="#" class="sidebar-link"><span class="sidebar-icon">❤️</span> Health</a>
+        </div>
+        <div class="sidebar-bottom">
+            <a href="#" onclick="logout()" class="sidebar-link" style="color: var(--danger-color);"><span
+                    class="sidebar-icon">🚪</span> Logout</a>
+        </div>
+    </div>
+
+    <script src="../../js/main.js"></script>
+    <script src="system_dashboard.js"></script>
+</body>
+
+</html>

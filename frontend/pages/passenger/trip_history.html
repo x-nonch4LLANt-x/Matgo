@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trip History - Matgo</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="profile_subpages.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="subpage-container">
+        <header class="header-section">
+            <a href="profile.html" class="btn btn-secondary back-btn">←</a>
+            <div class="search-bar-container">
+                <input type="text" class="search-input" placeholder="Search trips...">
+            </div>
+        </header>
+
+        <div id="tripList" class="trip-list animate-fade-in">
+            <!-- Trips injected via JS -->
+        </div>
+    </div>
+
+    <!-- Trip Details Modal -->
+    <div id="tripModal" class="modal-overlay">
+        <div id="modalContent" class="glass glass-card modal-content">
+            <button class="close-modal" onclick="closeTripModal()">×</button>
+
+            <div class="receipt-header">
+                <h3>Trip Receipt</h3>
+                <p id="receiptId" style="opacity: 0.7; font-size: 0.9rem;">TRIP-000</p>
+                <p id="receiptDate" style="opacity: 0.7; font-size: 0.8rem;">Date</p>
+            </div>
+
+            <div class="qr-code">
+                <!-- Mock QR Code -->
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=MatgoTripReceipt" alt="QR Code"
+                    style="width: 100%; height: 100%;">
+            </div>
+
+            <div class="receipt-details">
+                <div class="detail-row">
+                    <span class="detail-label">Route:</span>
+                    <span class="detail-value" id="receiptRoute">Route</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">From:</span>
+                    <span class="detail-value" id="receiptFrom">Origin</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">To:</span>
+                    <span class="detail-value" id="receiptTo">Dest</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Fleet:</span>
+                    <span class="detail-value" id="receiptFleet">Fleet</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Driver:</span>
+                    <span class="detail-value" id="receiptDriver">Name</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Conductor:</span>
+                    <span class="detail-value" id="receiptConductor">Name</span>
+                </div>
+                <div class="detail-row">
+                    <span class="detail-label">Payment:</span>
+                    <span class="detail-value" id="receiptMethod">Method</span>
+                </div>
+                <div class="detail-row" style="margin-top: 10px; font-size: 1.1rem;">
+                    <span class="detail-label">Total:</span>
+                    <span class="detail-value" id="receiptCost" style="color: var(--success-color);">0 KES</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../js/main.js"></script>
+    <script src="profile_subpages.js"></script>
+</body>
+
+</html>

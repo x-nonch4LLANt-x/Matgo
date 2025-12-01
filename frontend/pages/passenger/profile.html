@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profile - Matgo</title>
+    <link rel="stylesheet" href="../../css/style.css">
+    <link rel="stylesheet" href="profile.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="profile-container">
+        <div class="glass glass-card profile-header">
+            <div class="avatar">👤</div>
+            <h2 id="profileName">User</h2>
+            <p id="profileEmail" style="color: var(--text-dark); opacity: 0.8;">user@example.com</p>
+        </div>
+
+        <div class="profile-menu">
+            <a href="edit_profile.html" class="glass glass-card menu-item">
+                <span>Edit Profile</span>
+                <span>→</span>
+            </a>
+            <a href="payment_methods.html" class="glass glass-card menu-item">
+                <span>Payment Methods</span>
+                <span>→</span>
+            </a>
+            <a href="trip_history.html" class="glass glass-card menu-item">
+                <span>Trip History</span>
+                <span>→</span>
+            </a>
+            <a href="../settings/settings.html" class="glass glass-card menu-item">
+                <span>Settings</span>
+                <span>→</span>
+            </a>
+            <div class="glass glass-card menu-item" onclick="logout()" style="border-color: var(--danger-color);">
+                <span style="color: var(--danger-color);">Logout</span>
+                <span>→</span>
+            </div>
+        </div>
+
+        <!-- Sidebar Navigation -->
+        <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+        <div class="sidebar glass">
+            <div class="sidebar-top">
+                <h3>Matgo</h3>
+                <p style="font-size: 0.8rem; opacity: 0.7;">Hello, <span id="sidebarUser">User</span></p>
+            </div>
+            <div class="sidebar-links">
+                <a href="home.html" class="sidebar-link"><span class="sidebar-icon">🏠</span> Home</a>
+                <a href="booking.html" class="sidebar-link"><span class="sidebar-icon">🎫</span> Book Trip</a>
+                <a href="scan_pay.html" class="sidebar-link"><span class="sidebar-icon">💳</span> Scan & Pay</a>
+                <a href="profile.html" class="sidebar-link active"><span class="sidebar-icon">👤</span> Profile</a>
+            </div>
+            <div class="sidebar-bottom">
+                <a href="#" onclick="logout()" class="sidebar-link" style="color: var(--danger-color);"><span
+                        class="sidebar-icon">🚪</span> Logout</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="../../js/main.js"></script>
+    <script src="profile.js"></script>
+</body>
+
+</html>
